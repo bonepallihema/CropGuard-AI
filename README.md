@@ -52,11 +52,39 @@ python train.py --epochs 3
 
 ### 4. Launch Streamlit Application
 
-Run the interactive dashboard:
+Run the interactive dashboard locally:
 
 ```bash
 streamlit run app.py
 ```
+
+### 5. Deploying CropGuard AI
+
+You can deploy this app using Docker or any container hosting platform that supports Streamlit.
+
+#### Docker deployment
+
+1. Build the image:
+
+```bash
+docker build -t cropguard-ai .
+```
+
+2. Run the container:
+
+```bash
+docker run -p 8501:8501 cropguard-ai
+```
+
+3. Open the app at `http://localhost:8501`.
+
+#### Streamlit Community Cloud or container platform
+
+- Push the repository to GitHub.
+- Use `streamlit run app.py` as the startup command.
+- Ensure the `models/` directory remains in the deployed repository with `crop_disease_model.pth` and `class_mapping.json`.
+
+> Note: This app requires internet access for live weather data via the Open-Meteo API, or enable Demo Weather Mode if offline.
 
 ---
 
