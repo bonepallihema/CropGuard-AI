@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Dataset Folders
+New Plant Diseases Dataset(Augmented)/
+data/dataset/
+*.zip
+*.tar.gz
+
+# Environments & IDEs
+.venv/
+venv/
+ENV/
+.idea/
+.vscode/
+.system_generated/
+
+# OS files
+.DS_Store
+Thumbs.db
